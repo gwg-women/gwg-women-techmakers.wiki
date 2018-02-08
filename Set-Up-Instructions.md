@@ -1,9 +1,6 @@
 ### Following these instructions will enable you to run the app locally with your own Google Maps API key.
 This is an essential first step to contributing to this project.
 
-**Please Note!** 
-You should never include your API keys in code published to GitHub. To avoid doing this by mistake and make committing more convenient, export it from a JSON file that's included in your .gitignore.
-
 #
 
 [Special instructions for beginners](http://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html) - Follow these steps up to "Give GitHub your public keys".
