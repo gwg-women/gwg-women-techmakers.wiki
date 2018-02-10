@@ -36,6 +36,7 @@ This is an essential first step to contributing to this project.
     - Go to the Google API Console. 
     - Create or select a project. 
     - Click Continue to enable the Google Maps Android Backend API. `https://console.developers.google.com/flows/enableapi?apiid=maps_android_backend&reusekey=true` 
+    - Enable the Google Maps JavaScript API
     - On the _"Credentials"_ page, get an API key. [Click here for more detailed instructions on getting an API key](https://developers.google.com/maps/documentation/android-api/signup)
 
 
