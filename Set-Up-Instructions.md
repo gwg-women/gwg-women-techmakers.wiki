@@ -39,11 +39,10 @@ This is an essential first step to contributing to this project.
     - Enable the Google Maps JavaScript API
     - On the _"Credentials"_ page, get an API key. [Click here for more detailed instructions on getting an API key](https://developers.google.com/maps/documentation/android-api/signup)
 
+3. Copy the .env.example file to create your own .evn file.
 
-3.  **In the file master->index.html replace `mykey` with your Google Maps key.**
-`"https://maps.googleapis.com/maps/api/js?key=mykey&libraries=places&callback=initAutocomplete"`
+4. Add your key to the GOOGLE_API string in your .env file.
 
-
-4.  **Run the app.** You should be able to see it run on localhost.
+5.  **Run the app.** You should be able to see it run on localhost:8080.
 
 </p></details>
