@@ -39,7 +39,7 @@ This is an essential first step to contributing to this project.
     - Enable the Google Maps JavaScript API
     - On the _"Credentials"_ page, get an API key. [Click here for more detailed instructions on getting an API key](https://developers.google.com/maps/documentation/android-api/signup)
 
-3. Copy the .env.example file to create your own .evn file.
+3. Copy the .env.example file to create your own .env file.
 
 4. Add your key to the GOOGLE_API string in your .env file.
 
