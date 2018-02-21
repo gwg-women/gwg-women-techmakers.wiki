@@ -9,7 +9,7 @@ We're all working off of the "dev" branch.
 
 Click the "Fork" button. Once you've done that, you can use your favorite git client to clone your repository or just head straight to the command line:
 
-# Clone your fork to your local machine
+Clone your fork to your local machine
 `git clone https://github.com/<YOUR-USERNAME>/gwg-women-techmakers.git`
 
 To keep your fork up to date by tracking the original "upstream" repository that you forked. To do this, you'll need to add a remote:
