@@ -43,6 +43,8 @@ This is an essential first step to contributing to this project.
 
 4. Add your key to the GOOGLE_API string in your .env file.
 
-5.  **Run the app.** You should be able to see it run on localhost:8080.
+5.  Run the app by typing in **npm run build** You should be able to see it run on localhost:8080.
+
+6. put your API key inside .env.envelope and rename the file to **.env**
 
 </p></details>
