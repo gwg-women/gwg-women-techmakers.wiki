@@ -39,12 +39,17 @@ This is an essential first step to contributing to this project.
     - Enable the Google Maps JavaScript API
     - On the _"Credentials"_ page, get an API key. [Click here for more detailed instructions on getting an API key](https://developers.google.com/maps/documentation/android-api/signup)
 
-3. Copy the .env.example file to create your own .env file.
+3. **Get a OpenWeatherMap API key:**
+    - Go to the [OpenWeatherMap how to start](https://openweathermap.org/appid) page and click sign up  
+    - Create a free account
+    - Go to the API Keys tab
 
-4. Add your key to the GOOGLE_API string in your .env file.
+4. Copy the .env.example file to create your own .env file.
 
-5.  Run the app by typing in **npm run build** You should be able to see it run on localhost:8080.
+5. Add your keys to the GOOGLE_KEY and WEATHER_KEY strings in your .env file.
 
-6. put your API key inside .env.envelope and rename the file to **.env**
+6.  Run the app by typing in **npm run build** You should be able to see it run on localhost:8080.
+
+7. put your API key inside .env.envelope and rename the file to **.env**
 
 </p></details>
