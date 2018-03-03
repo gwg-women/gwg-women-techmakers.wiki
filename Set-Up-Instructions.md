@@ -48,8 +48,9 @@ This is an essential first step to contributing to this project.
 
 5. Add your keys to the GOOGLE_KEY and WEATHER_KEY strings in your .env file.
 
-6.  Run the app by typing in **npm run build** You should be able to see it run on localhost:8080.
+6. Install the dependencies. NPM: **npm install** or Yarn: **yarn install**
 
-7. put your API key inside .env.envelope and rename the file to **.env**
+7.  Run the app by typing in NPM: **npm start** or Yarn: **yarn start**. You should be able to see it run on localhost:3000.
+
 
 </p></details>
