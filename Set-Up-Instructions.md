@@ -46,7 +46,7 @@ This is an essential first step to contributing to this project.
 
 4. Copy the .env.example file to create your own .env file.
 
-5. Add your keys to the GOOGLE_KEY and WEATHER_KEY strings in your .env file.
+5. Add your keys to the REACT_APP_GKEY and REACT_APP_WEATHERKEY strings in your .env file.
 
 6. Install the dependencies. NPM: **npm install** or Yarn: **yarn install**
 
