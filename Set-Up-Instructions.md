@@ -50,7 +50,9 @@ This is an essential first step to contributing to this project.
 
 6. Install the dependencies. NPM: **npm install** or Yarn: **yarn install**
 
-7.  Run the app by typing in NPM: **npm start** or Yarn: **yarn start**. You should be able to see it run on localhost:3000.
+7. Type in **npm run build** or **yarn build** to prep the task.
+
+8.  Run the app by typing in NPM: **npm start** or Yarn: **yarn start**. You should be able to see it run on localhost:3000.
 
 
 </p></details>
