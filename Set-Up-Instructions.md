@@ -5,54 +5,80 @@ This is an essential first step to contributing to this project.
 
 [Special instructions for beginners](http://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html) - Follow these steps up to "Give GitHub your public keys".
 
-#
-
-<details><summary>Cloud9 Set Up Instructions</summary><p>
-
-1. **Visit [https://c9.io/account/ssh](https://c9.io/account/ssh) and copy the key below _"Connect to your private git repository"_.** (It's a very long string that starts with `ssh-rsa` and ends with your email.)	
 
 
-2. **Paste your C9 ssh key into your GitHub account.** Go to [https://github.com/settings/keys](https://github.com/settings/keys) and click _"New SSH key"_. 
+<summary>General Set Up Instructions</summary><p>
+
+1. <details><summary>Fork the repository to your github.</summary>
+
+    * To **fork** the project, head over to [gwg-women-techmakers](https://github.com/gwg-women/gwg-women-techmakers) and fork the project into your own github.
+
+    * Head into your forked project and click the green button that says **Clone or download** to see the URL to use to fork into your own computer. It should look a little something like this: 
+
+        ```https://github.com/<your_username>/gwg-women-techmakers.git```
+
+    * Open your command shell of choice and navigate to the folder where you want your project to be in. Type in: 
+    
+        ```git clone https://github.com/<your_username>/gwg-women-techmakers.git```
+</details>
 
 
-3. **Enter a title** (e.g.  'Cloud9'), paste the ssh key that you copied in the previous step, and click _"Add SSH key"_.
+2.  <details><summary>How to get your own API key</summary> 
 
+    *  Get Google Maps API
 
-4. **Choose "Clone with SSH" _instead of_ "Clone with HTTPS"**. When you stage files with `git remote add origin`, you should use a link that looks like this: `*git@github.com:*YOUR_USER_NAME/YOUR_REPO_NAME.git`. Pay attention to how that differs from `*https://github.com/*YOUR_USER_NAME/YOUR_REPO_NAME.git`. While cloning with SSH creates a remote that uses ssh authentication, the latter uses https, so it'll always prompt you to enter your username and password to authenticate the connection.
+        - Go to the [Google API Console](https://console.developers.google.com/apis)
+        - [Create or select a project for Google Maps Android Backend API](https://console.developers.google.com/flows/enableapi?apiid=maps_android_backend&reusekey=true) or search for it in **Library** panel
+        - [Create or select a project for Google Maps JavaScript API](https://developers.google.com/maps/documentation/javascript/get-api-key) or find it in **Library** panel
+        - In Google API Console check to see if the APIs are enabled in **Enabled APIs and services** panel
+        - In Google API Console retrieve your **API key** inside the **Credentials** panel.
+    
 
+    * Get a OpenWeatherMap API key:
+        - Go to the [OpenWeatherMap how to start](https://openweathermap.org/appid) page and click sign up  
+        - Create a free account
+        - Go to the API Keys tab
+</details>
 
-5. Once you've completed these steps, continue to the general set up instructions.
+2. <details><summary> Getting it running </summary>
+ 
+    * **Installing Dependencies**: 
+        - Navigate inside **gwg-women-techmakers** folder with your command shell and install all dependencies with your package manager of choice.
+            * NPM:      
+        `npm install`
+            * Yarn:     
+        `yarn install`
+    * **Inserting your API key**:
+        - Inside the directory, find **.env.example** and create a copy and name it **.env**. 
 
-</p></details>
+        NOTE: .env is in .gitignore and will not be uploaded to your github.
 
-#
+        - Your API key inside your environment variable (.env) should start with **REACT_APP**. 
+            - Google's API should look this: 
 
-<details><summary>General Set Up Instructions</summary><p>
+                ```REACT_APP_GKEY: api_key```
+            - Weather's API should look like this:
 
-1.  **Locate the** `package.json` **file and run command** `npm install` **from it's root directory to install all the dependencies.** 
+                ```REACT_APP_WEATHERKEY: api_key```
 
+    * **Starting the APP**:
 
-2.  **Get a Google Maps API key:** 
-    - Go to the Google API Console. [LINK](https://console.developers.google.com/apis)
-    - Create or select a project. 
-    - Click Continue to enable the Google Maps Android Backend API. `https://console.developers.google.com/flows/enableapi?apiid=maps_android_backend&reusekey=true` 
-    - Enable the Google Maps JavaScript API
-    - On the _"Credentials"_ page, get an API key. [Click here for more detailed instructions on getting an API key](https://developers.google.com/maps/documentation/android-api/signup)
+        * Build everything together with your package manager of choice:
+            * NPM: 
+            `npm run build` or `npm build`
 
-3. **Get a OpenWeatherMap API key:**
-    - Go to the [OpenWeatherMap how to start](https://openweathermap.org/appid) page and click sign up  
-    - Create a free account
-    - Go to the API Keys tab
+            * Yarn:
+            `yarn build`
 
-4. Copy the .env.example file to create your own .env file.
+        * Start it!:
+            * Run the app by typing in:
+                * NPM: 
+                ```npm start```
 
-5. Add your keys to the REACT_APP_GKEY and REACT_APP_WEATHERKEY strings in your .env file.
+                * Yarn: 
+                ```yarn start```
 
-6. Install the dependencies. NPM: **npm install** or Yarn: **yarn install**
+        You should be able to see it run on localhost:3000. That's it!
+</details>
 
-7. Type in **npm run build** or **yarn build** to prep the task.
-
-8.  Run the app by typing in NPM: **npm start** or Yarn: **yarn start**. You should be able to see it run on localhost:3000.
-
-
-</p></details>
+</p>
