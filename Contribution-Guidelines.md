@@ -41,6 +41,7 @@ When you're ready to submit your changes, create a pull request with the branch 
     - Do not merge your own PR
     - If you worked on UI/HTML, tag @digilou to review accessibility requirements. 
     - Tag 1 other team member to review your PR. 
+    - Allow up to 2 days for a PR to be reviewed and merged.
 
 3. Once it has been approved and merged, please delete your branch.
 
@@ -48,4 +49,4 @@ When you're ready to submit your changes, create a pull request with the branch 
 
 1. Do not merge the pull request to dev branch. Pull the branch locally. See here for [instructions](https://help.github.com/articles/checking-out-pull-requests-locally/).
 2. Leave comments with requested changes, do not modify other's code. 
-
+3. Please review and merge within 2 days of PR. If need more time, let team member know. 
