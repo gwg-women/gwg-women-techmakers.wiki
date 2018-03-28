@@ -34,4 +34,7 @@ After you've set up your local environment and assigned yourself an issue, follo
     - What did you do to solve the issue? Just a brief list of updates is good.
     - How can we test this to be sure it works?
 7. Assign a couple teammates to review your pull request and submit.
+    - Do not merge your own PR
+    - If you worked on UI/HTML, tag @digilou to review accessibility requirements. 
+
 8. Once it has been approved and merged, please delete your branch.
