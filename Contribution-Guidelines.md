@@ -28,14 +28,24 @@ After you've set up your local environment and assigned yourself an issue, follo
     - 'git commit -m "I did these things during this save"`
     - `git push`
     - The first push will ask you to create that branch to your fork on Github. Just follow it's instructions.
-5. When you're ready to submit your changes, create a pull request in the branch containing your changes from your forked repository. For more details refer :[GitHub : Creating the Pull Request](https://help.github.com/articles/creating-a-pull-request/)
-6. Fill out the pull request with these questions in mind:
+
+## Pull Requests
+
+When you're ready to submit your changes, create a pull request with the branch containing your changes from your forked repository. For more details refer :[GitHub : Creating the Pull Request](https://help.github.com/articles/creating-a-pull-request/)
+
+1. Fill out the pull request with these questions in mind:
     - What issue does it solve? Identify it with a `#` and the number, which will connect your issue and pull request automatically.
     - What did you do to solve the issue? Just a brief list of updates is good.
     - How can we test this to be sure it works?
-7. Assign a couple teammates to review your pull request and submit.
+2. Assign a couple teammates to review your pull request and submit.
     - Do not merge your own PR
     - If you worked on UI/HTML, tag @digilou to review accessibility requirements. 
     - Tag 1 other team member to review your PR. 
 
-8. Once it has been approved and merged, please delete your branch.
+3. Once it has been approved and merged, please delete your branch.
+
+## Reviewing a Pull Request
+
+1. Do not merge the pull request to dev branch. Pull the branch locally. See here for [instructions](https://help.github.com/articles/checking-out-pull-requests-locally/).
+2. Leave comments with requested changes, do not modify other's code. 
+
