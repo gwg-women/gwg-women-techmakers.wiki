@@ -36,5 +36,6 @@ After you've set up your local environment and assigned yourself an issue, follo
 7. Assign a couple teammates to review your pull request and submit.
     - Do not merge your own PR
     - If you worked on UI/HTML, tag @digilou to review accessibility requirements. 
+    - Tag 1 other team member to review your PR. 
 
 8. Once it has been approved and merged, please delete your branch.
